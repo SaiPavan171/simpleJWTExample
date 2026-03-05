@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="simpleJWTExample.DataAccess/simpleJWTExample.DataAccess.csproj" />
+  <Project Path="simpleJWTExample.Interface/simpleJWTExample.Interface.csproj" />
+  <Project Path="simpleJWTExample.Managers/simpleJWTExample.Managers.csproj" />
+  <Project Path="simpleJWTExample.Models/simpleJWTExample.Models.csproj" />
+  <Project Path="simpleJWTExample.Services/simpleJWTExample.Services.csproj" />
+  <Project Path="simpleJWTExample/simpleJWTExample.csproj" />
+</Solution>
